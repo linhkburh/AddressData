@@ -1,0 +1,2818 @@
+[
+  {
+    "State": "An Giang",
+    "City": "Huyện An Phú"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Châu Phú"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Chợ Mới"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Phú Tân"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Thoại Sơn"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Tịnh Biên"
+  },
+  {
+    "State": "An Giang",
+    "City": "Huyện Tri Tôn"
+  },
+  {
+    "State": "An Giang",
+    "City": "Thành Phố Châu Đốc"
+  },
+  {
+    "State": "An Giang",
+    "City": "Thành Phố Long Xuyên"
+  },
+  {
+    "State": "An Giang",
+    "City": "Thị Xã Tân Châu"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Huyện Châu Đức"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Huyện Côn Đảo"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Huyện Đất Đỏ"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Huyện Long Điền"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Huyện Xuyên Mộc"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Thành Phố Bà Rịa"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Thành Phố Vũng Tàu"
+  },
+  {
+    "State": "Bà Rịa - Vũng Tàu",
+    "City": "Thị Xã Phú Mỹ"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Hiệp Hòa"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Lạng Giang"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Lục Nam"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Lục Ngạn"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Sơn Động"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Tân Yên"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Việt Yên"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Yên Dũng"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Huyện Yên Thế"
+  },
+  {
+    "State": "Bắc Giang",
+    "City": "Thành Phố Bắc Giang"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Ba Bể"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Bạch Thông"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Chợ Đồn"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Chợ Mới"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Na Rì"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Ngân Sơn"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Huyện Pắc Nặm"
+  },
+  {
+    "State": "Bắc Kạn",
+    "City": "Thành Phố Bắc Kạn"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Huyện Đông Hải"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Huyện Hòa Bình"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Huyện Hồng Dân"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Huyện Phước Long"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Huyện Vĩnh Lợi"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Thành Phố Bạc Liêu"
+  },
+  {
+    "State": "Bạc Liêu",
+    "City": "Thị Xã Giá Rai"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Gia Bình"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Lương Tài"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Quế Võ"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Thuận Thành"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Tiên Du"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Huyện Yên Phong"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Thành Phố Bắc Ninh"
+  },
+  {
+    "State": "Bắc Ninh",
+    "City": "Thành Phố Từ Sơn"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Ba Tri"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Bình Đại"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Chợ Lách"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Giồng Trôm"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Mỏ Cày Bắc"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Mỏ Cày Nam"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Huyện Thạnh Phú"
+  },
+  {
+    "State": "Bến Tre",
+    "City": "Thành Phố Bến Tre"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện An Lão"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Hoài Ân"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Phù Cát"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Phù Mỹ"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Tây Sơn"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Tuy Phước"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Vân Canh"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Huyện Vĩnh Thạnh"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Thành Phố Quy Nhơn"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Thị Xã An Nhơn"
+  },
+  {
+    "State": "Bình Định",
+    "City": "Thị Xã Hoài Nhơn"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Huyện Bắc Tân Uyên"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Huyện Bàu Bàng"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Huyện Dầu Tiếng"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Huyện Phú Giáo"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Thành Phố Dĩ An"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Thành Phố Thủ Dầu Một"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Thành Phố Thuận An"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Thị Xã Bến Cát"
+  },
+  {
+    "State": "Bình Dương",
+    "City": "Thị Xã Tân Uyên"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Bù Đăng"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Bù Đốp"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Bù Gia Mập"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Chơn Thành"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Đồng Phú"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Hớn Quản"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Lộc Ninh"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Huyện Phú Riềng"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Thành Phố Đồng Xoài"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Thị Xã Bình Long"
+  },
+  {
+    "State": "Bình Phước",
+    "City": "Thị Xã Phước Long"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Bắc Bình"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Đức Linh"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Hàm Tân"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Hàm Thuận Bắc"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Hàm Thuận Nam"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Phú Quí"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Tánh Linh"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Huyện Tuy Phong"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Thành Phố Phan Thiết"
+  },
+  {
+    "State": "Bình Thuận",
+    "City": "Thị Xã La Gi"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Cái Nước"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Đầm Dơi"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Năm Căn"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Ngọc Hiển"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Phú Tân"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Thới Bình"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện Trần Văn Thời"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Huyện U Minh"
+  },
+  {
+    "State": "Cà Mau",
+    "City": "Thành Phố Cà Mau"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Huyện Cờ Đỏ"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Huyện Phong Điền"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Huyện Thới Lai"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Huyện Vĩnh Thạnh"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Quận Bình Thủy"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Quận Cái Răng"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Quận Ninh Kiều"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Quận Ô Môn"
+  },
+  {
+    "State": "Cần Thơ",
+    "City": "Quận Thốt Nốt"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Bảo Lạc"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Bảo Lâm"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Hạ Lang"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Hà Quảng"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Hòa An"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Nguyên Bình"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Quảng Hòa"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Thạch An"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Huyện Trùng Khánh"
+  },
+  {
+    "State": "Cao Bằng",
+    "City": "Thành Phố Cao Bằng"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Huyện Hòa Vang"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Cẩm Lệ"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Hải Châu"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Liên Chiểu"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Ngũ Hành Sơn"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Sơn Trà"
+  },
+  {
+    "State": "Đà Nẵng",
+    "City": "Quận Thanh Khê"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Buôn Đôn"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Cư Kuin"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Cư M'Gar"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Ea H'Leo"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Ea Kar"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Ea Súp"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Krông A Na"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Krông Bông"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Krông Búk"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Krông Năng"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Krông Pắc"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện Lắk"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Huyện M'Đrắk"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Thành Phố Buôn Ma Thuột"
+  },
+  {
+    "State": "Đắk Lắk",
+    "City": "Thị Xã Buôn Hồ"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Cư Jút"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Đăk Glong"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Đắk Mil"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Đắk R'Lấp"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Đắk Song"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Krông Nô"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Huyện Tuy Đức"
+  },
+  {
+    "State": "Đắk Nông",
+    "City": "Thành Phố Gia Nghĩa"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Điện Biên"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Điện Biên Đông"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Mường Ảng"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Mường Chà"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Mường Nhé"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Nậm Pồ"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Tủa Chùa"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Huyện Tuần Giáo"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Thành Phố Điện Biên Phủ"
+  },
+  {
+    "State": "Điện Biên",
+    "City": "Thị Xã Mường Lay"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Cẩm Mỹ"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Định Quán"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Long Thành"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Nhơn Trạch"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Tân Phú"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Thống Nhất"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Trảng Bom"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Vĩnh Cửu"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Huyện Xuân Lộc"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Thành Phố Biên Hòa"
+  },
+  {
+    "State": "Đồng Nai",
+    "City": "Thành Phố Long Khánh"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Cao Lãnh"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Hồng Ngự"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Lai Vung"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Lấp Vò"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Tam Nông"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Tân Hồng"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Thanh Bình"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Huyện Tháp Mười"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Thành Phố Cao Lãnh"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Thành Phố Hồng Ngự"
+  },
+  {
+    "State": "Đồng Tháp",
+    "City": "Thành Phố Sa Đéc"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Chư Păh"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Chư Prông"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Chư Pưh"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Chư Sê"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Đăk Đoa"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Đăk Pơ"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Đức Cơ"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Ia Grai"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Ia Pa"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Kbang"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Kông Chro"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Krông Pa"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Mang Yang"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Huyện Phú Thiện"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Thành Phố Pleiku"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Thị Xã An Khê"
+  },
+  {
+    "State": "Gia Lai",
+    "City": "Thị Xã Ayun Pa"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Bắc Mê"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Bắc Quang"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Đồng Văn"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Hoàng Su Phì"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Mèo Vạc"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Quản Bạ"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Quang Bình"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Vị Xuyên"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Xín Mần"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Huyện Yên Minh"
+  },
+  {
+    "State": "Hà Giang",
+    "City": "Thành Phố Hà Giang"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Huyện Bình Lục"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Huyện Kim Bảng"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Huyện Lý Nhân"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Huyện Thanh Liêm"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Thành Phố Phủ Lý"
+  },
+  {
+    "State": "Hà Nam",
+    "City": "Thị Xã Duy Tiên"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Ba Vì"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Chương Mỹ"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Đan Phượng"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Đông Anh"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Gia Lâm"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Hoài Đức"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Mê Linh"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Mỹ Đức"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Phú Xuyên"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Phúc Thọ"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Quốc Oai"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Sóc Sơn"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Thạch Thất"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Thanh Oai"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Thanh Trì"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Thường Tín"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Huyện Ứng Hòa"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Ba Đình"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Bắc Từ Liêm"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Cầu Giấy"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Đống Đa"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Hà Đông"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Hai Bà Trưng"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Hoàn Kiếm"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Hoàng Mai"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Long Biên"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Nam Từ Liêm"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Tây Hồ"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Quận Thanh Xuân"
+  },
+  {
+    "State": "Hà Nội",
+    "City": "Thị Xã Sơn Tây"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Cẩm Xuyên"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Can Lộc"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Đức Thọ"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Hương Khê"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Hương Sơn"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Kỳ Anh"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Lộc Hà"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Nghi Xuân"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Thạch Hà"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Huyện Vũ Quang"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Thành Phố Hà Tĩnh"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Thị Xã Hồng Lĩnh"
+  },
+  {
+    "State": "Hà Tĩnh",
+    "City": "Thị Xã Kỳ Anh"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Bình Giang"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Cẩm Giàng"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Gia Lộc"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Kim Thành"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Nam Sách"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Ninh Giang"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Thanh Hà"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Thanh Miện"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Huyện Tứ Kỳ"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Thành Phố Chí Linh"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Thành Phố Hải Dương"
+  },
+  {
+    "State": "Hải Dương",
+    "City": "Thị Xã Kinh Môn"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện An Dương"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện An Lão"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Bạch Long Vĩ"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Cát Hải"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Kiến Thụy"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Thủy Nguyên"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Tiên Lãng"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Huyện Vĩnh Bảo"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Đồ Sơn"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Dương Kinh"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Hải An"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Hồng Bàng"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Kiến An"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Lê Chân"
+  },
+  {
+    "State": "Hải Phòng",
+    "City": "Quận Ngô Quyền"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Huyện Châu Thành A"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Huyện Long Mỹ"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Huyện Phụng Hiệp"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Huyện Vị Thủy"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Thành Phố Ngã Bảy"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Thành Phố Vị Thanh"
+  },
+  {
+    "State": "Hậu Giang",
+    "City": "Thị Xã Long Mỹ"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Cao Phong"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Đà Bắc"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Kim Bôi"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Lạc Sơn"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Lạc Thủy"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Lương Sơn"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Mai Châu"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Tân Lạc"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Huyện Yên Thủy"
+  },
+  {
+    "State": "Hòa Bình",
+    "City": "Thành Phố Hòa Bình"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Ân Thi"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Khoái Châu"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Kim Động"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Phù Cừ"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Tiên Lữ"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Văn Giang"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Văn Lâm"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Huyện Yên Mỹ"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Thành Phố Hưng Yên"
+  },
+  {
+    "State": "Hưng Yên",
+    "City": "Thị Xã Mỹ Hào"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Cam Lâm"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Diên Khánh"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Khánh Sơn"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Khánh Vĩnh"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Trường Sa"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Huyện Vạn Ninh"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Thành Phố Cam Ranh"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Thành Phố Nha Trang"
+  },
+  {
+    "State": "Khánh Hòa",
+    "City": "Thị Xã Ninh Hòa"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện An Biên"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện An Minh"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Giang Thành"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Giồng Riềng"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Gò Quao"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Hòn Đất"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Kiên Hải"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Kiên Lương"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Tân Hiệp"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện U Minh Thượng"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Huyện Vĩnh Thuận"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Thành Phố Hà Tiên"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Thành Phố Phú Quốc"
+  },
+  {
+    "State": "Kiên Giang",
+    "City": "Thành Phố Rạch Giá"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Đắk Glei"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Đắk Hà"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Đắk Tô"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Ia H' Drai"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Kon Plông"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Kon Rẫy"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Ngọc Hồi"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Sa Thầy"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Huyện Tu Mơ Rông"
+  },
+  {
+    "State": "Kon Tum",
+    "City": "Thành Phố Kon Tum"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Mường Tè"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Nậm Nhùn"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Phong Thổ"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Sìn Hồ"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Tam Đường"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Tân Uyên"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Huyện Than Uyên"
+  },
+  {
+    "State": "Lai Châu",
+    "City": "Thành Phố Lai Châu"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Bảo Lâm"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Cát Tiên"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Đạ Huoai"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Đạ Tẻh"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Đam Rông"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Di Linh"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Đơn Dương"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Đức Trọng"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Lạc Dương"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Huyện Lâm Hà"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Thành Phố Bảo Lộc"
+  },
+  {
+    "State": "Lâm Đồng",
+    "City": "Thành Phố Đà Lạt"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Bắc Sơn"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Bình Gia"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Cao Lộc"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Chi Lăng"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Đình Lập"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Hữu Lũng"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Lộc Bình"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Tràng Định"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Văn Lãng"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Huyện Văn Quan"
+  },
+  {
+    "State": "Lạng Sơn",
+    "City": "Thành Phố Lạng Sơn"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Bắc Hà"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Bảo Thắng"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Bảo Yên"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Bát Xát"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Mường Khương"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Si Ma Cai"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Huyện Văn Bàn"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Thành Phố Lào Cai"
+  },
+  {
+    "State": "Lào Cai",
+    "City": "Thị Xã Sa Pa"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Bến Lức"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Cần Đước"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Cần Giuộc"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Đức Hòa"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Đức Huệ"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Mộc Hóa"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Tân Hưng"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Tân Thạnh"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Tân Trụ"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Thạnh Hóa"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Thủ Thừa"
+  },
+  {
+    "State": "Long An",
+    "City": "Huyện Vĩnh Hưng"
+  },
+  {
+    "State": "Long An",
+    "City": "Thành Phố Tân An"
+  },
+  {
+    "State": "Long An",
+    "City": "Thị Xã Kiến Tường"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Giao Thủy"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Hải Hậu"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Mỹ Lộc"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Nam Trực"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Nghĩa Hưng"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Trực Ninh"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Vụ Bản"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Xuân Trường"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Huyện Ý Yên"
+  },
+  {
+    "State": "Nam Định",
+    "City": "Thành Phố Nam Định"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Anh Sơn"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Con Cuông"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Diễn Châu"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Đô Lương"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Hưng Nguyên"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Kỳ Sơn"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Nam Đàn"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Nghi Lộc"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Nghĩa Đàn"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Quế Phong"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Quỳ Châu"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Quỳ Hợp"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Quỳnh Lưu"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Tân Kỳ"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Thanh Chương"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Tương Dương"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Huyện Yên Thành"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Thành Phố Vinh"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Thị Xã Cửa Lò"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Thị Xã Hoàng Mai"
+  },
+  {
+    "State": "Nghệ An",
+    "City": "Thị Xã Thái Hòa"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Gia Viễn"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Hoa Lư"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Kim Sơn"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Nho Quan"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Yên Khánh"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Huyện Yên Mô"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Thành Phố Ninh Bình"
+  },
+  {
+    "State": "Ninh Bình",
+    "City": "Thành Phố Tam Điệp"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Bác Ái"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Ninh Hải"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Ninh Phước"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Ninh Sơn"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Thuận Bắc"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Huyện Thuận Nam"
+  },
+  {
+    "State": "Ninh Thuận",
+    "City": "Thành Phố Phan Rang-Tháp Chàm"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Cẩm Khê"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Đoan Hùng"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Hạ Hòa"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Lâm Thao"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Phù Ninh"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Tam Nông"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Tân Sơn"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Thanh Ba"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Thanh Sơn"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Thanh Thủy"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Huyện Yên Lập"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Thành Phố Việt Trì"
+  },
+  {
+    "State": "Phú Thọ",
+    "City": "Thị Xã Phú Thọ"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Đồng Xuân"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Phú Hòa"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Sơn Hòa"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Sông Hinh"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Tây Hòa"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Huyện Tuy An"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Thành Phố Tuy Hòa"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Thị Xã Đông Hòa"
+  },
+  {
+    "State": "Phú Yên",
+    "City": "Thị Xã Sông Cầu"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Bố Trạch"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Lệ Thủy"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Minh Hóa"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Quảng Ninh"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Quảng Trạch"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Huyện Tuyên Hóa"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Thành Phố Đồng Hới"
+  },
+  {
+    "State": "Quảng Bình",
+    "City": "Thị Xã Ba Đồn"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Bắc Trà My"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Đại Lộc"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Đông Giang"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Duy Xuyên"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Hiệp Đức"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Nam Giang"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Nam Trà My"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Nông Sơn"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Núi Thành"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Phú Ninh"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Phước Sơn"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Quế Sơn"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Tây Giang"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Thăng Bình"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Huyện Tiên Phước"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Thành Phố Hội An"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Thành Phố Tam Kỳ"
+  },
+  {
+    "State": "Quảng Nam",
+    "City": "Thị Xã Điện Bàn"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Ba Tơ"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Bình Sơn"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Lý Sơn"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Minh Long"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Mộ Đức"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Nghĩa Hành"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Sơn Hà"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Sơn Tây"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Sơn Tịnh"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Trà Bồng"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Huyện Tư Nghĩa"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Thành Phố Quảng Ngãi"
+  },
+  {
+    "State": "Quảng Ngãi",
+    "City": "Thị Xã Đức Phổ"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Ba Chẽ"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Bình Liêu"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Cô Tô"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Đầm Hà"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Hải Hà"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Tiên Yên"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Huyện Vân Đồn"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thành Phố Cẩm Phả"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thành Phố Hạ Long"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thành Phố Móng Cái"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thành Phố Uông Bí"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thị Xã Đông Triều"
+  },
+  {
+    "State": "Quảng Ninh",
+    "City": "Thị Xã Quảng Yên"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Cam Lộ"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Cồn Cỏ"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Đa Krông"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Gio Linh"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Hải Lăng"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Hướng Hóa"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Triệu Phong"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Huyện Vĩnh Linh"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Thành Phố Đông Hà"
+  },
+  {
+    "State": "Quảng Trị",
+    "City": "Thị Xã Quảng Trị"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Cù Lao Dung"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Kế Sách"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Long Phú"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Mỹ Tú"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Mỹ Xuyên"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Thạnh Trị"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Huyện Trần Đề"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Thành Phố Sóc Trăng"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Thị Xã Ngã Năm"
+  },
+  {
+    "State": "Sóc Trăng",
+    "City": "Thị Xã Vĩnh Châu"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Bắc Yên"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Mai Sơn"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Mộc Châu"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Mường La"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Phù Yên"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Quỳnh Nhai"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Sông Mã"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Sốp Cộp"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Thuận Châu"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Vân Hồ"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Huyện Yên Châu"
+  },
+  {
+    "State": "Sơn La",
+    "City": "Thành Phố Sơn La"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Bến Cầu"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Dương Minh Châu"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Gò Dầu"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Tân Biên"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Huyện Tân Châu"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Thành Phố Tây Ninh"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Thị Xã Hòa Thành"
+  },
+  {
+    "State": "Tây Ninh",
+    "City": "Thị Xã Trảng Bàng"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Đông Hưng"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Hưng Hà"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Kiến Xương"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Quỳnh Phụ"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Thái Thụy"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Tiền Hải"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Huyện Vũ Thư"
+  },
+  {
+    "State": "Thái Bình",
+    "City": "Thành Phố Thái Bình"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Đại Từ"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Định Hóa"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Đồng Hỷ"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Phú Bình"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Phú Lương"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Huyện Võ Nhai"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Thành Phố Phổ Yên"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Thành Phố Sông Công"
+  },
+  {
+    "State": "Thái Nguyên",
+    "City": "Thành Phố Thái Nguyên"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Bá Thước"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Cẩm Thủy"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Đông Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Hà Trung"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Hậu Lộc"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Hoằng Hóa"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Lang Chánh"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Mường Lát"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Nga Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Ngọc Lặc"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Như Thanh"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Như Xuân"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Nông Cống"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Quan Hóa"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Quan Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Quảng Xương"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Thạch Thành"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Thiệu Hóa"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Thọ Xuân"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Thường Xuân"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Triệu Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Vĩnh Lộc"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Huyện Yên Định"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Thành Phố Sầm Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Thành Phố Thanh Hóa"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Thị Xã Bỉm Sơn"
+  },
+  {
+    "State": "Thanh Hóa",
+    "City": "Thị Xã Nghi Sơn"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện A Lưới"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện Nam Đông"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện Phong Điền"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện Phú Lộc"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện Phú Vang"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Huyện Quảng Điền"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Thành Phố Huế"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Thị Xã Hương Thủy"
+  },
+  {
+    "State": "Thừa Thiên Huế",
+    "City": "Thị Xã Hương Trà"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Cái Bè"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Cai Lậy"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Chợ Gạo"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Gò Công Đông"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Gò Công Tây"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Tân Phú Đông"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Huyện Tân Phước"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Thành Phố Mỹ Tho"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Thị Xã Cai Lậy"
+  },
+  {
+    "State": "Tiền Giang",
+    "City": "Thị Xã Gò Công"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Huyện Bình Chánh"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Huyện Cần Giờ"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Huyện Củ Chi"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Huyện Hóc Môn"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Huyện Nhà Bè"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 1"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 10"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 11"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 12"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 3"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 4"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 5"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 6"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 7"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận 8"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Bình Tân"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Bình Thạnh"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Gò Vấp"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Phú Nhuận"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Tân Bình"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Quận Tân Phú"
+  },
+  {
+    "State": "TP. Hồ Chí Minh",
+    "City": "Thành Phố Thủ Đức"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Càng Long"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Cầu Kè"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Cầu Ngang"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Châu Thành"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Duyên Hải"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Tiểu Cần"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Huyện Trà Cú"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Thành Phố Trà Vinh"
+  },
+  {
+    "State": "Trà Vinh",
+    "City": "Thị Xã Duyên Hải"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Chiêm Hóa"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Hàm Yên"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Lâm Bình"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Na Hang"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Sơn Dương"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Huyện Yên Sơn"
+  },
+  {
+    "State": "Tuyên Quang",
+    "City": "Thành Phố Tuyên Quang"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Bình Tân"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Long Hồ"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Mang Thít"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Tam Bình"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Trà Ôn"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Huyện Vũng Liêm"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Thành Phố Vĩnh Long"
+  },
+  {
+    "State": "Vĩnh Long",
+    "City": "Thị Xã Bình Minh"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Bình Xuyên"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Lập Thạch"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Sông Lô"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Tam Đảo"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Tam Dương"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Vĩnh Tường"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Huyện Yên Lạc"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Thành Phố Phúc Yên"
+  },
+  {
+    "State": "Vĩnh Phúc",
+    "City": "Thành Phố Vĩnh Yên"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Lục Yên"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Mù Căng Chải"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Trạm Tấu"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Trấn Yên"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Văn Chấn"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Văn Yên"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Huyện Yên Bình"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Thành Phố Yên Bái"
+  },
+  {
+    "State": "Yên Bái",
+    "City": "Thị Xã Nghĩa Lộ"
+  }
+]
